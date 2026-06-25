@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Google Search</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:Arial;">
+    
+    <h1>Google Search</h1>
+
+    <form action="https://www.google.com/search" method="GET">
+        <input type="text" name="q" placeholder="Search Google" size="40">
+        <br><br>
+        <input type="submit" value="Search">
+    </form>
+
+</body>
+</html>
